@@ -56,7 +56,7 @@ export default async function MainPage({
 
     return (
       <div className={styles.dashboardContainer}>
-        {!preferences.wrapped2025Hidden && (
+        {!preferences.wrapped2026Hidden && (
           <WrappedBanner text={t("wrappedText")} />
         )}
         <Dashboard

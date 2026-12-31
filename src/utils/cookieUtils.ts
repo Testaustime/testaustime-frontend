@@ -5,7 +5,7 @@ import {
   smoothChartsCookieName,
   maxTimeUnitCookieName,
   DEFAULT_MAX_TIME_UNIT,
-  wrapped2025CookieName,
+  wrapped2026CookieName,
 } from "./constants";
 import { isDayRange, TimeUnit } from "./dateUtils";
 
@@ -20,13 +20,13 @@ export const getPreferences = () => {
     (cookies().get(smoothChartsCookieName)?.value || "true") === "true";
   const maxTimeUnit =
     cookies().get(maxTimeUnitCookieName)?.value || DEFAULT_MAX_TIME_UNIT;
-  const wrapped2025Hidden =
-    cookies().get(wrapped2025CookieName)?.value === "true";
+  const wrapped2026Hidden =
+    cookies().get(wrapped2026CookieName)?.value === "true";
 
   return {
     dayRange: defaultDayRange ?? DEFAULT_DAY_RANGE,
     smoothCharts,
     maxTimeUnit: maxTimeUnit as unknown as TimeUnit,
-    wrapped2025Hidden,
+    wrapped2026Hidden,
   };
 };
