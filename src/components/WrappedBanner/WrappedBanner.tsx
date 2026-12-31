@@ -1,13 +1,13 @@
 import { ActionIcon, CloseIcon } from "@mantine/core";
 import styles from "./styles.module.css";
 import { cookies } from "next/headers";
-import { wrapped2025CookieName } from "../../utils/constants";
+import { wrapped2026CookieName } from "../../utils/constants";
 
 export const WrappedBanner = ({ text }: { text: string }) => {
   // eslint-disable-next-line @typescript-eslint/require-await
   async function closeBanner() {
     "use server";
-    cookies().set(wrapped2025CookieName, "true", {
+    cookies().set(wrapped2026CookieName, "true", {
       path: "/",
       httpOnly: true,
       expires: new Date(Date.now() + 1000 * 60 * 60 * 24 * 365),

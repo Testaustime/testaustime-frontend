@@ -15,6 +15,7 @@ import {
 import { redirect } from "next/navigation";
 import { WrappedBanner } from "../../components/WrappedBanner/WrappedBanner";
 import { getPreferences } from "../../utils/cookieUtils";
+import { isWrapped2026Visible } from "../../utils/wrappedUtils";
 
 export default async function MainPage({
   params: { locale },
@@ -56,7 +57,7 @@ export default async function MainPage({
 
     return (
       <div className={styles.dashboardContainer}>
-        {!preferences.wrapped2025Hidden && (
+        {!preferences.wrapped2026Hidden && isWrapped2026Visible() && (
           <WrappedBanner text={t("wrappedText")} />
         )}
         <Dashboard
